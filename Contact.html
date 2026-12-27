@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | NeonArcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Header: the hidden checkbox opens the mobile menu without JavaScript -->
+<header class="header">
+  <a class="logo" href="index.html"><img src="logo.svg" alt="">Neon<span>Arcade</span></a>
+  <input type="checkbox" id="menu" class="menu-box" aria-label="Open menu">
+  <label for="menu" class="menu-btn">☰</label>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <div class="tools">
+    <form action="products.html" role="search"><input type="search" placeholder="Search gear" aria-label="Search"></form>
+    <button class="cart" id="cart" type="button" aria-label="Shopping cart">🛒 <span id="cart-count" aria-live="polite">0</span></button>
+    <a class="btn ghost" href="contact.html">Login</a>
+    <a class="btn" href="contact.html">Sign Up</a>
+  </div>
+</header>
+
+<main>
+<section class="banner" style="--bg:url('https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1800&q=75')">
+  <h1>Contact Us</h1>
+  <p>Questions about a build or an order? Send us a message.</p>
+  
+</section>
+<section class="section ">
+  <h2>Contact Information</h2>
+  <div class="grid">
+    <article class="card pad"><h3>Email</h3><p><a href="mailto:support@neonarcade.example">support@neonarcade.example</a></p></article>
+    <article class="card pad"><h3>Phone</h3><p><a href="tel:+923000000000">+92 300 0000000</a></p></article>
+    <article class="card pad"><h3>Address</h3><p>Your business address, city, country</p></article>
+    <article class="card pad"><h3>Follow Us</h3><p><p class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">X</a><a href="#" aria-label="YouTube">▶</a></p></p></article>
+  </div>
+</section>
+<section class="section split alt">
+  <div>
+    <h2>Send a Message</h2>
+    <!-- Web3Forms sends each message to the email linked to this access key -->
+    <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="f27d0e10-d390-4a4e-a050-0409878ad288">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" required>
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" required>
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" type="text" required>
+      <label for="product">Choose a Product</label>
+      <select id="product" name="product">
+        <option value="">Select a product (optional)</option>
+        <option value="Vortex RTX Tower - $1499">Vortex RTX Tower - $1499</option>
+        <option value="Blade X16 Laptop - $1039">Blade X16 Laptop - $1039</option>
+        <option value="Horizon 27″ 165Hz - $279">Horizon 27″ 165Hz - $279</option>
+        <option value="Pulse Mechanical Board - $89">Pulse Mechanical Board - $89</option>
+        <option value="Viper Wireless Mouse - $59">Viper Wireless Mouse - $59</option>
+        <option value="EchoStrike Headset - $79">EchoStrike Headset - $79</option>
+        <option value="Throne Ergo Chair - $183">Throne Ergo Chair - $183</option>
+        <option value="Glow XL Desk Mat - $29">Glow XL Desk Mat - $29</option>
+        <option value="Nova Pro Controller - $69">Nova Pro Controller - $69</option>
+        <option value="Titan Creator PC - $1949">Titan Creator PC - $1949</option>
+        <option value="Raider 15 Laptop - $1689">Raider 15 Laptop - $1689</option>
+        <option value="Nano 65% Keyboard - $116">Nano 65% Keyboard - $116</option>
+        <option value="Falcon Wired Mouse - $77">Falcon Wired Mouse - $77</option>
+        <option value="Studio 7.1 Headset - $129">Studio 7.1 Headset - $129</option>
+        <option value="Curve 34″ Ultrawide - $363">Curve 34″ Ultrawide - $363</option>
+        <option value="Apex Racing Chair - $298">Apex Racing Chair - $298</option>
+        <option value="Halo Headset Stand - $38">Halo Headset Stand - $38</option>
+        <option value="Retro Play Console - $90">Retro Play Console - $90</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button class="btn" type="submit">Submit</button>
+    </form>
+  </div>
+  <div>
+    <h2>Visit Us</h2>
+    <p>Support hours: Monday to Saturday, 10am to 7pm (sample).</p>
+    <div class="map">📍 Map placeholder</div>
+  </div>
+</section>
+</main>
+
+<!-- Footer: same on every page -->
+<footer class="footer">
+  <div><a class="logo" href="index.html"><img src="logo.svg" alt="">Neon<span>Arcade</span></a><p>Gaming hardware for players who care about every frame.</p><p class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">X</a><a href="#" aria-label="YouTube">▶</a></p></div>
+  <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div><h3>Categories</h3><ul><li><a href="products.html#gaming-pcs">Gaming PCs</a></li><li><a href="products.html#gaming-laptops">Gaming Laptops</a></li><li><a href="products.html#gaming-keyboards">Gaming Keyboards</a></li><li><a href="products.html#gaming-mice">Gaming Mice</a></li><li><a href="products.html#gaming-headsets">Gaming Headsets</a></li><li><a href="products.html#gaming-monitors">Gaming Monitors</a></li><li><a href="products.html#gaming-chairs">Gaming Chairs</a></li><li><a href="products.html#gaming-accessories">Gaming Accessories</a></li><li><a href="products.html#controllers-and-consoles">Controllers and Consoles</a></li></ul></div>
+  <div><h3>Contact</h3><p>support@neonarcade.example<br>+92 300 0000000<br>Your business address</p>
+    <form class="news" action="#">
+      <label for="foot-email">Email address</label>
+      <input id="foot-email" type="email" placeholder="you@example.com" required>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </div>
+  <p class="copy">© 2026 NeonArcade. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

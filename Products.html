@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | NeonArcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Header: the hidden checkbox opens the mobile menu without JavaScript -->
+<header class="header">
+  <a class="logo" href="index.html"><img src="logo.svg" alt="">Neon<span>Arcade</span></a>
+  <input type="checkbox" id="menu" class="menu-box" aria-label="Open menu">
+  <label for="menu" class="menu-btn">☰</label>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html" aria-current="page">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="tools">
+    <form action="products.html" role="search"><input type="search" placeholder="Search gear" aria-label="Search"></form>
+    <button class="cart" id="cart" type="button" aria-label="Shopping cart">🛒 <span id="cart-count" aria-live="polite">0</span></button>
+    <a class="btn ghost" href="contact.html">Login</a>
+    <a class="btn" href="contact.html">Sign Up</a>
+  </div>
+</header>
+
+<main>
+<section class="banner" style="--bg:url('https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1800&q=75')">
+  <h1>The Gear Store</h1>
+  <p>Nine categories, one setup: yours.</p>
+  
+</section>
+<nav class="catnav" aria-label="Categories"><a href="#gaming-pcs">Gaming PCs</a><a href="#gaming-laptops">Gaming Laptops</a><a href="#gaming-keyboards">Gaming Keyboards</a><a href="#gaming-mice">Gaming Mice</a><a href="#gaming-headsets">Gaming Headsets</a><a href="#gaming-monitors">Gaming Monitors</a><a href="#gaming-chairs">Gaming Chairs</a><a href="#gaming-accessories">Gaming Accessories</a><a href="#controllers-and-consoles">Controllers and Consoles</a><a href="#featured">Featured</a><a href="#best">Best Sellers</a><a href="#new">New Arrivals</a><a href="#offers">Special Offers</a></nav>
+<section class="section alt" id="featured">
+  <h2>Featured Products</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=75" alt="Vortex RTX Tower" loading="lazy">
+      <div class="pad">
+        <h3>Vortex RTX Tower</h3>
+        <p>Custom towers with RGB and high airflow.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1499</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Custom towers with RGB and high airflow. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=75" alt="Blade X16 Laptop" loading="lazy">
+      <div class="pad">
+        <h3>Blade X16 Laptop</h3>
+        <p>Desktop speed you can carry.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1299</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Desktop speed you can carry. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=75" alt="Horizon 27″ 165Hz" loading="lazy">
+      <div class="pad">
+        <h3>Horizon 27″ 165Hz</h3>
+        <p>High refresh rates for smooth motion.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$279</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>High refresh rates for smooth motion. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section alt" id="best">
+  <h2>Best Sellers</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=700&q=75" alt="Pulse Mechanical Board" loading="lazy">
+      <div class="pad">
+        <h3>Pulse Mechanical Board</h3>
+        <p>Mechanical switches and per-key lighting.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$89</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Mechanical switches and per-key lighting. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=75" alt="Viper Wireless Mouse" loading="lazy">
+      <div class="pad">
+        <h3>Viper Wireless Mouse</h3>
+        <p>Light bodies and precise sensors.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$59</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Light bodies and precise sensors. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=700&q=75" alt="EchoStrike Headset" loading="lazy">
+      <div class="pad">
+        <h3>EchoStrike Headset</h3>
+        <p>Positional audio and clear microphones.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$99</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Positional audio and clear microphones. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section alt" id="new">
+  <h2>New Arrivals</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=700&q=75" alt="Throne Ergo Chair" loading="lazy">
+      <div class="pad">
+        <h3>Throne Ergo Chair</h3>
+        <p>Lumbar support for long sessions.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$229</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Lumbar support for long sessions. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=75" alt="Glow XL Desk Mat" loading="lazy">
+      <div class="pad">
+        <h3>Glow XL Desk Mat</h3>
+        <p>Pads, stands and lighting for your desk.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$29</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Pads, stands and lighting for your desk. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=75" alt="Nova Pro Controller" loading="lazy">
+      <div class="pad">
+        <h3>Nova Pro Controller</h3>
+        <p>Play from the sofa in comfort.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$69</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Play from the sofa in comfort. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section alt" id="offers">
+  <h2>Special Offers</h2>
+  <div class="grid">
+    <article class="card product">
+      <span class="badge">20% off</span><img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=75" alt="Blade X16 Laptop" loading="lazy">
+      <div class="pad">
+        <h3>Blade X16 Laptop</h3>
+        <p>Desktop speed you can carry.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1039 <del>$1299</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Desktop speed you can carry. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">20% off</span><img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=700&q=75" alt="EchoStrike Headset" loading="lazy">
+      <div class="pad">
+        <h3>EchoStrike Headset</h3>
+        <p>Positional audio and clear microphones.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$79 <del>$99</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Positional audio and clear microphones. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">20% off</span><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=700&q=75" alt="Throne Ergo Chair" loading="lazy">
+      <div class="pad">
+        <h3>Throne Ergo Chair</h3>
+        <p>Lumbar support for long sessions.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$183 <del>$229</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Lumbar support for long sessions. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-pcs">
+  <h2>Gaming PCs</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=75" alt="Vortex RTX Tower" loading="lazy">
+      <div class="pad">
+        <h3>Vortex RTX Tower</h3>
+        <p>Custom towers with RGB and high airflow.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1499</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Custom towers with RGB and high airflow. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=75" alt="Titan Creator PC" loading="lazy">
+      <div class="pad">
+        <h3>Titan Creator PC</h3>
+        <p>Custom towers with RGB and high airflow.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1949 <del>$2166</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Custom towers with RGB and high airflow. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-laptops">
+  <h2>Gaming Laptops</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=75" alt="Blade X16 Laptop" loading="lazy">
+      <div class="pad">
+        <h3>Blade X16 Laptop</h3>
+        <p>Desktop speed you can carry.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1299</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Desktop speed you can carry. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=75" alt="Raider 15 Laptop" loading="lazy">
+      <div class="pad">
+        <h3>Raider 15 Laptop</h3>
+        <p>Desktop speed you can carry.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$1689 <del>$1877</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Desktop speed you can carry. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-keyboards">
+  <h2>Gaming Keyboards</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=700&q=75" alt="Pulse Mechanical Board" loading="lazy">
+      <div class="pad">
+        <h3>Pulse Mechanical Board</h3>
+        <p>Mechanical switches and per-key lighting.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$89</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Mechanical switches and per-key lighting. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=700&q=75" alt="Nano 65% Keyboard" loading="lazy">
+      <div class="pad">
+        <h3>Nano 65% Keyboard</h3>
+        <p>Mechanical switches and per-key lighting.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$116 <del>$129</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Mechanical switches and per-key lighting. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-mice">
+  <h2>Gaming Mice</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=75" alt="Viper Wireless Mouse" loading="lazy">
+      <div class="pad">
+        <h3>Viper Wireless Mouse</h3>
+        <p>Light bodies and precise sensors.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$59</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Light bodies and precise sensors. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=75" alt="Falcon Wired Mouse" loading="lazy">
+      <div class="pad">
+        <h3>Falcon Wired Mouse</h3>
+        <p>Light bodies and precise sensors.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$77 <del>$86</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Light bodies and precise sensors. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-headsets">
+  <h2>Gaming Headsets</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=700&q=75" alt="EchoStrike Headset" loading="lazy">
+      <div class="pad">
+        <h3>EchoStrike Headset</h3>
+        <p>Positional audio and clear microphones.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$99</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Positional audio and clear microphones. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=700&q=75" alt="Studio 7.1 Headset" loading="lazy">
+      <div class="pad">
+        <h3>Studio 7.1 Headset</h3>
+        <p>Positional audio and clear microphones.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$129 <del>$143</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Positional audio and clear microphones. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-monitors">
+  <h2>Gaming Monitors</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=75" alt="Horizon 27″ 165Hz" loading="lazy">
+      <div class="pad">
+        <h3>Horizon 27″ 165Hz</h3>
+        <p>High refresh rates for smooth motion.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$279</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>High refresh rates for smooth motion. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=75" alt="Curve 34″ Ultrawide" loading="lazy">
+      <div class="pad">
+        <h3>Curve 34″ Ultrawide</h3>
+        <p>High refresh rates for smooth motion.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$363 <del>$403</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>High refresh rates for smooth motion. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-chairs">
+  <h2>Gaming Chairs</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=700&q=75" alt="Throne Ergo Chair" loading="lazy">
+      <div class="pad">
+        <h3>Throne Ergo Chair</h3>
+        <p>Lumbar support for long sessions.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$229</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Lumbar support for long sessions. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=700&q=75" alt="Apex Racing Chair" loading="lazy">
+      <div class="pad">
+        <h3>Apex Racing Chair</h3>
+        <p>Lumbar support for long sessions.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$298 <del>$331</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Lumbar support for long sessions. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="gaming-accessories">
+  <h2>Gaming Accessories</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=75" alt="Glow XL Desk Mat" loading="lazy">
+      <div class="pad">
+        <h3>Glow XL Desk Mat</h3>
+        <p>Pads, stands and lighting for your desk.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$29</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Pads, stands and lighting for your desk. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=700&q=75" alt="Halo Headset Stand" loading="lazy">
+      <div class="pad">
+        <h3>Halo Headset Stand</h3>
+        <p>Pads, stands and lighting for your desk.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$38 <del>$42</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Pads, stands and lighting for your desk. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="section " id="controllers-and-consoles">
+  <h2>Controllers and Consoles</h2>
+  <div class="grid">
+    <article class="card product">
+      <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=75" alt="Nova Pro Controller" loading="lazy">
+      <div class="pad">
+        <h3>Nova Pro Controller</h3>
+        <p>Play from the sofa in comfort.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$69</p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Play from the sofa in comfort. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+    <article class="card product">
+      <span class="badge">10% off</span><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=75" alt="Retro Play Console" loading="lazy">
+      <div class="pad">
+        <h3>Retro Play Console</h3>
+        <p>Play from the sofa in comfort.</p>
+        <p class="stars" aria-label="Rated 4 out of 5">★★★★☆</p>
+        <p class="price">$90 <del>$100</del></p>
+        <button class="btn add-cart" type="button">Add to Cart</button>
+        <a class="btn ghost" href="contact.html">Shop Now</a>
+        <details><summary>View Details</summary><p>Play from the sofa in comfort. Includes a 1-year warranty (sample text).</p></details>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+
+<!-- Footer: same on every page -->
+<footer class="footer">
+  <div><a class="logo" href="index.html"><img src="logo.svg" alt="">Neon<span>Arcade</span></a><p>Gaming hardware for players who care about every frame.</p><p class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="X">X</a><a href="#" aria-label="YouTube">▶</a></p></div>
+  <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div><h3>Categories</h3><ul><li><a href="products.html#gaming-pcs">Gaming PCs</a></li><li><a href="products.html#gaming-laptops">Gaming Laptops</a></li><li><a href="products.html#gaming-keyboards">Gaming Keyboards</a></li><li><a href="products.html#gaming-mice">Gaming Mice</a></li><li><a href="products.html#gaming-headsets">Gaming Headsets</a></li><li><a href="products.html#gaming-monitors">Gaming Monitors</a></li><li><a href="products.html#gaming-chairs">Gaming Chairs</a></li><li><a href="products.html#gaming-accessories">Gaming Accessories</a></li><li><a href="products.html#controllers-and-consoles">Controllers and Consoles</a></li></ul></div>
+  <div><h3>Contact</h3><p>support@neonarcade.example<br>+92 300 0000000<br>Your business address</p>
+    <form class="news" action="#">
+      <label for="foot-email">Email address</label>
+      <input id="foot-email" type="email" placeholder="you@example.com" required>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </div>
+  <p class="copy">© 2026 NeonArcade. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
